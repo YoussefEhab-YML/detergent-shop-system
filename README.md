@@ -187,7 +187,8 @@ vite.config.js               Development server and API proxy
 
 ## Documentation
 
-- [Requirements and implementation specification](docs/Requirements-and-Implementation.docx)
+- [SAD analysis and implementation documentation (PDF)](docs/Requirements-and-Implementation.pdf)
+- [Editable Word version of the documentation](docs/Requirements-and-Implementation.docx)
 - [Arabic team handoff and feature summary](docs/Team-Handoff-Arabic.md)
 - [Arabic technology guide](docs/Technology-Guide-Arabic.md)
 
