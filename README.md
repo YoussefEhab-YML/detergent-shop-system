@@ -12,6 +12,34 @@ A local-first, Arabic RTL point-of-sale and store operations application for a d
 - **Languages:** Arabic RTL interface; English project guide with Arabic handoff and technology documents
 - **AI-enabled assistant:** local, read-only rule-based helper; it does not send store data to an external AI provider
 
+## Screenshots
+
+The following screenshots show the application in **Light Mode** using the included demonstration data. They provide a quick visual guide to the main work areas; no live store data is shown.
+
+### Dashboard
+
+![Dashboard showing daily sales, invoice activity, low-stock alerts and shortcuts in Light Mode](docs/screenshots/01-dashboard-light.png)
+
+The dashboard summarizes today's activity, inventory alerts and common actions in one place.
+
+### Point of sale
+
+![Point of sale with a multi-item draft invoice in Light Mode](docs/screenshots/02-sales-light.png)
+
+Search or browse products, add several items to the current invoice and choose the customer and payment method before completing a sale.
+
+### Inventory and stocktake
+
+![Inventory balances, reorder thresholds and stock valuation in Light Mode](docs/screenshots/03-inventory-light.png)
+
+The inventory view shows on-hand quantities, storage locations, reorder levels, low-stock status and stock value.
+
+### Shifts
+
+![Current shift and previous shift history in Light Mode](docs/screenshots/04-shifts-light.png)
+
+Review the current drawer balance, close a shift, and inspect prior shift summaries including cash, Visa, returns, expenses and vault transfers.
+
 ## Features
 
 ### Sales and customer service
